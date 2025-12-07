@@ -1,0 +1,23 @@
+cabal-version:   3.0
+name:            haskell
+version:         0.1.0.0
+license:         NONE
+author:          OliwierLechnik
+maintainer:      oliwier.lechnik@gmail.com
+build-type:      Simple
+extra-doc-files: CHANGELOG.md
+
+common warnings
+    ghc-options: -Wall
+
+executable haskell
+    import:           warnings
+    main-is:          Main.hs
+    other-modules:    Preprocessor
+    build-depends:    base ^>=4.18.2.1,
+                        text,
+                        megaparsec,
+                        parser-combinators,
+                        mod
+    hs-source-dirs:   app
+    default-language: Haskell2010
